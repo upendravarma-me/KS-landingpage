@@ -1,36 +1,86 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Kernel Sphere Landing Page
+
+Marketing and product landing page for **Kernel Sphere**, a DOM-native browser automation platform for developer workflows.
+
+This project is built with Next.js App Router and includes a single-page home experience with:
+- Hero section with Docs/GitHub CTAs
+- Model/provider badges
+- "How It Works" flow cards
+- Use-case highlights
+- Community and company footer links
+- Custom 404 page
+
+## Tech Stack
+
+- Next.js 16 (App Router)
+- React 19
+- TypeScript
+- Tailwind CSS v4
+- ESLint 9
+
+## Project Structure
+
+```text
+src/
+  app/
+    globals.css
+    layout.tsx
+    not-found.tsx
+    page.tsx
+  components/
+    Footer.tsx
+    HomePageContent.tsx
+    Navbar.tsx
+public/
+  logo/
+```
 
 ## Getting Started
 
-First, run the development server:
+### Prerequisites
+
+- Node.js 20+ (recommended)
+- npm
+
+### Install
+
+```bash
+npm install
+```
+
+### Run Locally
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open `http://localhost:3000`.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Available Scripts
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- `npm run dev` - Start local development server
+- `npm run build` - Create production build
+- `npm run start` - Start production server
+- `npm run lint` - Run ESLint
 
-## Learn More
+## Routes
 
-To learn more about Next.js, take a look at the following resources:
+- `/` - Main landing page
+- `*` - Custom not found page (`src/app/not-found.tsx`)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Note: The UI includes links to `/docs`, `/examples`, `/changelog`, `/privacy`, and `/terms`. Add matching route files under `src/app/` to make those pages live.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Assets and Styling
 
-## Deploy on Vercel
+- Global styles: `src/app/globals.css`
+- Page and component styling: Tailwind utility classes in component files
+- Brand assets: `public/logo/*`
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Deployment
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Deploy as a standard Next.js app (for example on Vercel).
+
+```bash
+npm run build
+npm run start
+```

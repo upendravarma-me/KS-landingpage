@@ -5,6 +5,11 @@ import Navbar from "../components/Navbar";
 export const metadata: Metadata = {
   title: "Kernel Sphere",
   description: "Kernel Sphere is a DOM-native automation platform for developers.",
+  icons: {
+    icon: "/logo/Fav-icon.jpg",
+    shortcut: "/logo/Fav-icon.jpg",
+    apple: "/logo/Logo.png",
+  },
 };
 
 export default function RootLayout({
